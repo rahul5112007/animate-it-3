@@ -1,5 +1,6 @@
 {
     "name": "Animate It! #3",
+    "version": "0.0.1",
     "description": "",
     "dependencies": {
         "device": "*",
